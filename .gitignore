@@ -1,0 +1,10 @@
+# Raw benchmark outputs
+results_B1_security_final/*/
+results_B2_dependency_latency_final/*/
+
+# Large aggregate JSON files
+results_B1_security_final/aggregate_results.json
+results_B2_dependency_latency_final/aggregate_results.json
+
+# Optional raw JSON summaries
+**/production_summary.json

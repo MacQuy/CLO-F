@@ -1,0 +1,69 @@
+{
+  "network": {
+    "host": "127.0.0.1",
+    "base_node_port": 9000,
+    "message_timeout_ms": 2000,
+    "connect_retry_count": 20,
+    "connect_retry_delay_ms": 100
+  },
+  "shards": [
+    {
+      "shard_id": 0,
+      "nodes": [
+        {
+          "node_id": "node1",
+          "host": "127.0.0.1",
+          "port": 9000
+        },
+        {
+          "node_id": "node2",
+          "host": "127.0.0.1",
+          "port": 9001
+        },
+        {
+          "node_id": "node3",
+          "host": "127.0.0.1",
+          "port": 9002
+        },
+        {
+          "node_id": "node4",
+          "host": "127.0.0.1",
+          "port": 9003
+        }
+      ]
+    },
+    {
+      "shard_id": 1,
+      "nodes": [
+        {
+          "node_id": "node5",
+          "host": "127.0.0.1",
+          "port": 9004
+        },
+        {
+          "node_id": "node6",
+          "host": "127.0.0.1",
+          "port": 9005
+        },
+        {
+          "node_id": "node7",
+          "host": "127.0.0.1",
+          "port": 9006
+        },
+        {
+          "node_id": "node8",
+          "host": "127.0.0.1",
+          "port": 9007
+        }
+      ]
+    }
+  ],
+  "consensus": {
+    "type": "pbft_quorum_commit",
+    "block_interval_ms": 500,
+    "block_max_txs": 200,
+    "effective_block_max_txs": 32,
+    "f": 1,
+    "quorum": 3
+  }
+}

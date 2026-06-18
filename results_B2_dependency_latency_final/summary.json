@@ -1,0 +1,8 @@
+{
+  "total_runs": 48,
+  "successful_runs": 48,
+  "failed_runs": 0,
+  "generated_at_unix": 1781562502,
+  "aggregate_csv": "aggregate_results.csv",
+  "aggregate_json": "aggregate_results.json"
+}
